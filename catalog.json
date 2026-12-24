@@ -2,7 +2,7 @@
   "schema_version": 1,
   "published": true,
   "channel": "stable",
-  "generated_at": "2026-12-24T11:56:33.973543Z",
+  "generated_at": "2026-12-24T11:57:52.312789Z",
   "repository": "bkbooth94/dedco-construct-releases",
   "apps": [
     {
@@ -39,7 +39,13 @@
       "executable": "MUSIC.exe",
       "website": "https://music.mosdawson.com/",
       "icon": "icons/music.png",
-      "release": null
+      "release": {
+        "version": "1.1.6",
+        "url": "https://github.com/bkbooth94/dedco-construct-releases/releases/download/music-v1.1.6/MUSIC-Setup-1.1.6.exe",
+        "sha256": "042d2404542e25c87f4bbdcaf48f7148bbbb146841d30402db55d5530b238ee3",
+        "size_bytes": 49886880,
+        "published_at": "2026-12-24T11:57:40Z"
+      }
     }
   ]
 }
