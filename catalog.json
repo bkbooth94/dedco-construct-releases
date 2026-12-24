@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "published": false,
+  "published": true,
   "channel": "stable",
-  "generated_at": "2026-12-23T00:00:00Z",
+  "generated_at": "2026-12-24T11:55:56.283783Z",
   "repository": "bkbooth94/dedco-construct-releases",
   "apps": [
     {
@@ -11,7 +11,13 @@
       "executable": "LDA.exe",
       "website": "https://app.mosdawson.com/",
       "icon": "icons/lda.png",
-      "release": null
+      "release": {
+        "version": "1.1.6",
+        "url": "https://github.com/bkbooth94/dedco-construct-releases/releases/download/lda-v1.1.6/LDA-Setup-1.1.6.exe",
+        "sha256": "6cb24091f50e988cc7ef4070aa3c3afc113ac65333966447360378e741c97d33",
+        "size_bytes": 49855556,
+        "published_at": "2026-12-24T11:55:41Z"
+      }
     },
     {
       "id": "cstudio-play",
