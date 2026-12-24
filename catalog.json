@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "published": false,
+  "channel": "stable",
+  "generated_at": "2026-12-23T00:00:00Z",
+  "repository": "bkbooth94/dedco-construct-releases",
+  "apps": [
+    {
+      "id": "lda",
+      "name": "Lost Dog Arcade",
+      "executable": "LDA.exe",
+      "website": "https://app.mosdawson.com/",
+      "icon": "icons/lda.png",
+      "release": null
+    },
+    {
+      "id": "cstudio-play",
+      "name": "Catalog Studio / Player",
+      "executable": "CStudio-PLAY.exe",
+      "website": "https://app.mosdawson.com/player.html",
+      "icon": "icons/cstudio-play.png",
+      "release": null
+    },
+    {
+      "id": "music",
+      "name": "MOS DAWSON MUSIC",
+      "executable": "MUSIC.exe",
+      "website": "https://music.mosdawson.com/",
+      "icon": "icons/music.png",
+      "release": null
+    }
+  ]
+}
