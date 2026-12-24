@@ -2,7 +2,7 @@
   "schema_version": 1,
   "published": true,
   "channel": "stable",
-  "generated_at": "2026-12-24T11:55:56.283783Z",
+  "generated_at": "2026-12-24T11:56:33.973543Z",
   "repository": "bkbooth94/dedco-construct-releases",
   "apps": [
     {
@@ -25,7 +25,13 @@
       "executable": "CStudio-PLAY.exe",
       "website": "https://app.mosdawson.com/player.html",
       "icon": "icons/cstudio-play.png",
-      "release": null
+      "release": {
+        "version": "1.1.6",
+        "url": "https://github.com/bkbooth94/dedco-construct-releases/releases/download/cstudio-play-v1.1.6/CStudio-PLAY-Setup-1.1.6.exe",
+        "sha256": "741c3f8ec43824b857a01f3f1a70fda8a11a0673c850e15f5c2d4f41c6eb30f5",
+        "size_bytes": 49861905,
+        "published_at": "2026-12-24T11:56:20Z"
+      }
     },
     {
       "id": "music",
