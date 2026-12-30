@@ -2,7 +2,7 @@
   "schema_version": 1,
   "published": true,
   "channel": "stable",
-  "generated_at": "2026-12-24T11:57:52.312789Z",
+  "generated_at": "2026-12-30T11:20:10.867246Z",
   "repository": "bkbooth94/dedco-construct-releases",
   "apps": [
     {
@@ -12,11 +12,11 @@
       "website": "https://app.mosdawson.com/",
       "icon": "icons/lda.png",
       "release": {
-        "version": "1.1.6",
-        "url": "https://github.com/bkbooth94/dedco-construct-releases/releases/download/lda-v1.1.6/LDA-Setup-1.1.6.exe",
-        "sha256": "6cb24091f50e988cc7ef4070aa3c3afc113ac65333966447360378e741c97d33",
-        "size_bytes": 49855556,
-        "published_at": "2026-12-24T11:55:41Z"
+        "version": "1.1.7",
+        "url": "https://github.com/bkbooth94/dedco-construct-releases/releases/download/lda-v1.1.7/LDA-Setup-1.1.7.exe",
+        "sha256": "8de1e91d6b8db95a5e77203af4f35ddf61817250237bed88bf776d639539deed",
+        "size_bytes": 49851331,
+        "published_at": "2026-12-30T11:19:57Z"
       }
     },
     {
